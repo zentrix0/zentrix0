@@ -17,7 +17,6 @@ Backend Developer mit Fokus auf Discord Bots und APIs.
 [![](https://skillicons.dev/icons?i=redis)](https://redis.io/ "Redis")
 
 ### Tools & Services:
-[![](https://skillicons.dev/icons?i=pycharm)](https://jetbrains.com/pycharm/ "PyCharm")
 [![](https://skillicons.dev/icons?i=figma)](https://www.figma.com/ "Figma")
 [![](https://skillicons.dev/icons?i=cloudflare)](https://cloudflare.com/ "Cloudflare")
 [![](https://skillicons.dev/icons?i=discord)](https://discord.com/ "Discord")
@@ -26,10 +25,12 @@ Backend Developer mit Fokus auf Discord Bots und APIs.
 ## 🚀 Projects:
 
 ### BlazeBot
-A powerful Discord Bot with a modern web dashboard.
+
+Discord can be simpler.
+One bot for everything that should run behind the scenes. So you can spend more time on your community.
 
 **Links:**
-- 🌐 [Dashboard](https://dash.blazebot.me)
+- 🌐 [Dashboard](https://blazebot.app)
 
 ---
 
