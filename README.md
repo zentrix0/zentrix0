@@ -1,7 +1,8 @@
 # Hey, ich bin zentrix 👋
 
-Backend Developer mit Fokus auf Discord Bots und APIs.
+I'm a software developer interested in building applications, backend systems and modern web experiences.
 
+I mainly work with Python and have experience with Angular and web development.
 ## 💻 Tech Stack:
 
 ### Languages:
@@ -26,12 +27,6 @@ Backend Developer mit Fokus auf Discord Bots und APIs.
 
 ### BlazeBot
 
-Discord can be simpler.
-One bot for everything that should run behind the scenes. So you can spend more time on your community.
+An AI-powered Discord bot and web dashboard focused on simplifying community management.
+🌐 [Website](https://blazebot.app)
 
-**Links:**
-- 🌐 [Dashboard](https://blazebot.app)
-
----
-
-*Always learning, always building.* 🔧
